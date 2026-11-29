@@ -40,8 +40,15 @@ Use one of three strategies:
 Default to `imported` for customized skills, templates, prompts, role files, and
 small personal workflows.
 
-Default to `index-only` for plugins, MCP servers, external workflow frameworks,
-CLIs, runtime packages, and complete solution repositories.
+Default to `index-only` for externally maintained skills, agent prompts, plugins,
+MCP servers, external workflow frameworks, CLIs, runtime packages, and complete
+solution repositories. External skill directories contain only `README.md`:
+a short introduction, canonical upstream links, and install/update instructions.
+Do not store upstream skill bodies, converted prompts, scripts, data, or assets.
+
+Copying from a local installation or converting a prompt to Codex format does
+not establish personal ownership. An intentional personal rewrite may remain
+`imported`; record the ownership decision and upstream attribution.
 
 ## Skill Categories
 
@@ -64,17 +71,19 @@ environment variables by name only.
 
 ## Upstream Tracking
 
-When importing third-party or community-maintained capabilities, keep a local
-copy as the working version and record upstream metadata in the registry:
+For externally maintained capabilities, keep a reference note and record
+upstream metadata in the registry:
 
 - `repo`: owner and repository name.
 - `url`: repository URL when available.
 - `path`: upstream file or directory path.
-- `commit`: upstream commit used as the comparison base.
+- `commit`: upstream commit observed during the audit (not an installation pin).
 - `last_checked`: date the upstream reference was checked.
 
-Do not auto-overwrite local skills from upstream. Compare, review, and merge
-changes intentionally because skill text changes agent behavior.
+Install or update external capabilities through upstream instructions; do not
+refresh copies in this repository. For personally owned forks, compare and merge
+upstream ideas intentionally without overwriting custom behavior. `last_checked`
+records source inspection; it does not claim installation or runtime validation.
 
 ## External Solutions
 

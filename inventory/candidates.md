@@ -1,5 +1,12 @@
 # Local Capability Candidates
 
+Current policy (2026-11-29): the five personal skills retain complete content;
+`agent-reach`, `frontend-design`, `ui-ux-pro-max`, and all five `agency-*`
+entries are now README-only external references. Checked boxes below mean
+cataloged, not necessarily copied. The historical import recommendations below
+are superseded by [ADR-0003](../docs/adr/0003-personal-skills-and-external-references.md).
+See the [source audit](skill-upstream-audit-2026-11-29.md) for current results.
+
 Generated from local Codex, agent, plugin, and MCP locations on 2026-05-28.
 This file is a decision list. It does not mean the capabilities have been
 imported into this repository.

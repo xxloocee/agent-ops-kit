@@ -2,7 +2,7 @@
 
 ## Status
 
-Accepted
+Accepted; external skill handling refined by [ADR-0003](0003-personal-skills-and-external-references.md).
 
 ## Context
 

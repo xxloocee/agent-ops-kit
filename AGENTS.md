@@ -15,7 +15,13 @@ workflows, agent roles, prompts, and templates.
 ## Architecture Rules
 
 - `registry/` indexes capabilities. It should not contain full capability bodies.
-- `skills/` contains standalone skills.
+- `skills/` contains complete personal skills and README-only references to external skills.
+- Keep personal skill bodies, scripts, and assets locally. For externally maintained
+  skills, keep only a brief introduction, upstream links, and installation/update
+  instructions; do not vendor SKILL.md, prompts, scripts, data, or assets.
+- Format conversion alone does not make an external skill a personal skill.
+  Preserve a rewritten fork only when personal ownership is explicit, and record
+  its origin. Audit commits are observations, not installation pins.
 - `plugins/` contains installable or package-shaped plugin assets.
 - `mcp/` contains server/client documentation and example configs.
 - `workflows/` composes skills, agents, prompts, MCP tools, and templates.

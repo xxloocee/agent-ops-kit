@@ -7,7 +7,7 @@ Automation is added only after a capability is stable and repeatedly used.
 ## Domains
 
 - Registry: searchable metadata and import status.
-- Skills: standalone instruction packages that are small enough to own locally.
+- Skills: complete personal instruction packages and README-only external references.
 - Plugins: indexed external bundles with manifests and package boundaries.
 - MCP: tool server/client notes, launch commands, and safe example configs.
 - Workflows: repeatable procedures that compose skills, agents, MCP tools, and
@@ -28,15 +28,15 @@ unless the platform dependency is explicit.
 Start with an inventory entry. Promote to the registry only when the capability
 is intentionally kept.
 
-Small, text-centered, highly customized assets can be imported as concrete local
-content: skills, templates, prompts, role definitions, and small personal
-workflows.
+Personally authored or intentionally maintained custom assets are kept as
+concrete local content: skills, templates, prompts, role definitions, and small
+personal workflows. Preserve their behavior and supporting files.
 
-Large external systems should be indexed instead of copied: plugins, MCP
-servers, complete workflow frameworks, CLIs, and solution repositories with
-their own runtime or release lifecycle. Keep a local note that explains when to
-use the solution, what upstream version was checked, and what local boundary
-applies.
+Externally maintained skills and systems are indexed instead of copied,
+regardless of size: skills, agent prompts, plugins, MCP servers, workflow
+frameworks, CLIs, and solution repositories. Keep a brief introduction, canonical
+source links, and upstream installation/update instructions. Source inspection
+commits record evidence and do not pin the version users install.
 
 Copy only the files required for local ownership and keep license or source
 notes with imported third-party material.
