@@ -13,5 +13,10 @@ cd agency-agents
 ```
 
 已有上游克隆时先 `git pull --ff-only`，再执行转换和安装命令更新。
-上游安装为 `~/.codex/agents/code-reviewer.toml` 自定义 agent；本仓库的 `agency-code-review` 是历史索引 ID。
+上游安装为 `~/.codex/agents/code-reviewer.toml` 自定义 agent，实际名称为 `Code Reviewer`。
+本目录与 registry 的 `agency-code-review` 仅保留历史索引标识，不提供固定正文或 `SKILL.md`。
+
+从旧版 skill 适配迁移时，先按上述命令安装并确认生成了 `code-reviewer.toml`，
+再将原 `~/.codex/skills/agency-code-review/` 整个目录移到技能搜索目录之外备份，
+避免两种格式重复启用。使用时按上游名称指定 `Code Reviewer` agent。
 安装格式详见[上游说明](https://github.com/msitarzewski/agency-agents/blob/main/integrations/codex/README.md)。

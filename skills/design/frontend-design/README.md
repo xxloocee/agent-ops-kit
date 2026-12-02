@@ -10,5 +10,5 @@
 npx skills add https://github.com/vipulgupta2048/codex-skills --skill frontend-design --global --agent codex
 ```
 
-后续从同一来源更新已安装的 skill；本目录仅保存介绍与安装方式。
+更新时重新执行上述同来源安装命令；本目录仅保存介绍与安装方式，不复制安装后的内容。
 完整说明见[上游 skill](https://github.com/vipulgupta2048/codex-skills/tree/main/skills/frontend-design)。

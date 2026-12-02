@@ -79,3 +79,36 @@
 信息和上游安装方法；个人自定义 skill 继续在仓库维护完整内容。
 
 已有机器安装与本仓库目录独立；本次迁移没有修改已安装的 Codex 全局 skill。
+
+## 2026-11-30 本机安装复核
+
+按用户要求，再次检查 `frontend-design` 与 `agency-code-review`：
+
+- 通过 `git ls-remote ... HEAD` 重新查询两个上游，提交仍分别为
+  `cd9f49a17c673b2f5818ba022dff2bfea29a7c9f` 和
+  `8ae6164602c95ca78828b148b9052460ee426885`，与前次检查一致。
+- 本机 `frontend-design` 的全部 7 个文件与已核对的上游逐字节一致。
+- 本机 `agency-code-review` 的 `SKILL.md` 和 `agents/openai.yaml` 与原收录适配一致；
+  对应上游 `engineering/engineering-code-reviewer.md` 自原比较基线以来未变。
+  本机 skill 适配与上游 Codex custom agent 是不同安装格式，不能声称二者文件相同。
+- 两者均没有需要同步的新内容，因此没有覆盖本机文件或新增重复的 custom agent。
+- 项目中的两个目录均仅有 `README.md`；补充更新方式和格式差异，更新 registry
+  的 `last_checked`，未重新固化任何外部正文、脚本或资产。
+
+本次仅比较来源与文件，没有运行 skill 工作流或测试。
+
+## 2026-11-30 Agency Code Review 格式迁移
+
+用户进一步明确要求更新本机安装格式，已完成以下迁移：
+
+- 再次查询上游 HEAD，仍为 `8ae6164602c95ca78828b148b9052460ee426885`。
+- 使用上游 `scripts/convert.sh --tool codex --out <工作区产出目录>` 生成 Codex 格式，
+  只将其中的 `code-reviewer.toml` 安装到本机 `~/.codex/agents/`。
+- 文件包含上游生成的 `name`、`description`、`developer_instructions`；
+  实际名称为 `Code Reviewer`，完整指令正文与上游源文件一致。
+- 原 `~/.codex/skills/agency-code-review/` 已整体移至工作区 `output` 下的迁移备份，
+  不再留在全局技能搜索目录；备份内容与原文件哈希一致。
+- 收录仓库只更新简介、上游安装/更新索引和旧格式迁移说明，未存入生成的 TOML、
+  旧 skill 正文或上游角色正文。历史 `skill.agency-code-review` 索引 ID 保留。
+
+已核对生成字段、正文、安装文件和备份完整性；没有执行 agent 审查流程或测试。

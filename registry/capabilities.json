@@ -36,19 +36,19 @@
       "tags": ["skill", "review", "code-review", "quality"],
       "description": "Constructive code review skill focused on correctness, security, maintainability, performance, and tests.",
       "source": "https://github.com/msitarzewski/agency-agents",
-      "entrypoint": "README.md (upstream installation instructions)",
+      "entrypoint": "README.md (upstream Code Reviewer custom-agent installation)",
       "dependencies": ["Git", "Bash", "upstream Codex conversion and installation scripts"],
       "inputs": ["diff", "pull request", "code changes"],
       "outputs": ["findings", "risks", "test gaps", "review summary"],
       "secrets": [],
       "last_verified": "2026-05-28",
-      "notes": "External reference only; install and update through upstream. Source audit: inventory/skill-upstream-audit-2026-11-29.md. Runtime installation was not verified.",
+      "notes": "External index only; install and update the upstream Code Reviewer Codex custom agent. Legacy local skill format migrated on 2026-11-30; historical registry ID retained. Generated fields, source body, installed file, and backup integrity checked; agent workflow not executed. See inventory/skill-upstream-audit-2026-11-29.md.",
       "upstream": {
         "repo": "msitarzewski/agency-agents",
         "url": "https://github.com/msitarzewski/agency-agents",
         "path": "engineering/engineering-code-reviewer.md",
         "commit": "8ae6164602c95ca78828b148b9052460ee426885",
-        "last_checked": "2026-11-29",
+        "last_checked": "2026-11-30",
         "notes": "Source inspected against the previously recorded commit; observation only, not an installation pin. Upstream provides Codex custom agents."
       },
       "import_strategy": "index-only"
@@ -153,7 +153,7 @@
         "url": "https://github.com/vipulgupta2048/codex-skills",
         "path": "skills/frontend-design",
         "commit": "cd9f49a17c673b2f5818ba022dff2bfea29a7c9f",
-        "last_checked": "2026-11-29",
+        "last_checked": "2026-11-30",
         "notes": "Canonical source identified by matching all seven previously collected files, including the MIT license. Observation only, not an installation pin."
       }
     },
